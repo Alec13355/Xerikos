@@ -59,6 +59,20 @@ h1 .accent{font-style:italic;color:var(--olive)}
 .btn-ghost:hover{border-color:var(--olive);color:var(--olive);transform:translateY(-2px)}
 .gloss{margin:56px 0 0;max-width:420px;color:var(--stalk);font-family:var(--mono);font-size:11.5px;line-height:1.7;letter-spacing:.02em;border-left:1px solid var(--line-2);padding-left:14px}
 .gloss b{color:var(--olive);font-weight:500}
+.about-body .gloss{margin:6px 0 0}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+.trust span{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--stalk);border:1px solid var(--line-2);border-radius:2px;padding:6px 11px}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+.step{background:var(--ink);padding:30px}
+.step .mk{font-family:var(--mono);font-size:12px;color:var(--olive);letter-spacing:.1em}
+.step h4{margin:12px 0 8px;font-family:var(--sans);font-weight:600;font-size:16.5px;letter-spacing:.01em}
+.step p{margin:0;color:var(--stalk);font-size:15px;line-height:1.55}
+.pov-terms{margin-top:28px;max-width:62ch}
+.pov-terms p{margin:0;color:var(--stalk);font-size:17px}
+.pov-terms b{color:var(--bone);font-weight:500}
+.contact-lede{margin:-14px 0 0;max-width:52ch;color:var(--stalk);font-size:clamp(17px,2vw,19px)}
 
 section.block{position:relative;z-index:2;padding:clamp(78px,11vw,140px) 0;border-top:1px solid var(--line)}
 .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:56px}
