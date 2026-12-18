@@ -42,6 +42,11 @@ const PRINCIPLES = [
   ['Leave you able to run it', 'No lock-in to me by design. Clear handoff, real documentation, a team that owns what they run.'],
 ]
 
+const GUIDES = [
+  ['/getting-started-with-ai', 'How to get started with AI in a small business', 'Find the right first task, set data rules, and test it cheaply. Most of it you can do without me.'],
+  ['/ai-proof-of-concept', 'How to run a small AI proof of concept', 'What a POC should prove, what drives the cost, and when to skip it.'],
+]
+
 export default function App() {
   const [scrolled, setScrolled] = useState(false)
   useEffect(() => {
@@ -70,7 +75,7 @@ export default function App() {
         <Field />
         <div className="wrap">
           <div className="hero-inner">
-            <Reveal as="span" className="eyebrow" delay={0.05}>Xerikos — AI automation for growing businesses · Omaha</Reveal>
+            <Reveal as="span" className="eyebrow" delay={0.05}>AI proofs of concept for small &amp; growing businesses · Omaha</Reveal>
             <h1>
               <span className="l1"><TextReveal text="Prove AI pays for itself" delay={0.15} /></span>
               <span className="l2">
@@ -79,7 +84,7 @@ export default function App() {
               </span>
             </h1>
             <Reveal as="p" className="lede" delay={1.05}>
-              Xerikos builds small, fixed-price AI automations for growing businesses &mdash; document intake, inbox triage, client-file prep &mdash; inside the <b>Microsoft 365 and Azure you already pay for.</b> You see it working on your own data in about three weeks, for a fraction of agency pricing.
+              Xerikos builds small, fixed-price AI solutions for growing businesses &mdash; document intake, inbox triage, client-file prep &mdash; inside the <b>Microsoft 365 and Azure you already pay for.</b> You see it working on your own data in about three weeks, for a fraction of agency pricing.
             </Reveal>
             <Reveal className="cta-row" delay={1.18}>
               <a className="btn-primary" href={CALL_HREF}>{CALL_LABEL}</a>
@@ -120,9 +125,10 @@ export default function App() {
         <section className="block" id="offer">
           <div className="wrap">
             <Reveal className="sec-head"><span className="num">02</span><h2>The Proof of Value. <em>Three weeks, one process.</em></h2></Reveal>
+            <Reveal as="p" className="sec-intro">Think of it as an AI proof of concept (POC) that also has to show it&rsquo;s worth the money.</Reveal>
             <Reveal className="steps">
               {POV_STEPS.map(([h, p], i) => (
-                <div className="step" key={h}><span className="mk">{String(i + 1).padStart(2, '0')}</span><h4>{h}</h4><p>{p}</p></div>
+                <div className="step" key={h}><span className="mk">{String(i + 1).padStart(2, '0')}</span><h3>{h}</h3><p>{p}</p></div>
               ))}
             </Reveal>
             <Reveal className="pov-terms" delay={0.1}>
@@ -136,7 +142,7 @@ export default function App() {
             <Reveal className="sec-head"><span className="num">03</span><h2>What this looks like.</h2></Reveal>
             <Reveal className="principles">
               {EXAMPLES.map(([h, p]) => (
-                <div className="pr" key={h}><span className="mk">+</span><div><h4>{h}</h4><p>{p}</p></div></div>
+                <div className="pr" key={h}><span className="mk">+</span><div><h3>{h}</h3><p>{p}</p></div></div>
               ))}
             </Reveal>
           </div>
@@ -192,7 +198,7 @@ export default function App() {
             <Reveal className="sec-head"><span className="num">06</span><h2>How I work, in four rules.</h2></Reveal>
             <Reveal className="principles">
               {PRINCIPLES.map(([h, p]) => (
-                <div className="pr" key={h}><span className="mk">+</span><div><h4>{h}</h4><p>{p}</p></div></div>
+                <div className="pr" key={h}><span className="mk">+</span><div><h3>{h}</h3><p>{p}</p></div></div>
               ))}
             </Reveal>
           </div>
@@ -216,6 +222,17 @@ export default function App() {
                 </div>
               </Reveal>
             </div>
+          </div>
+        </section>
+
+        <section className="block" id="guides">
+          <div className="wrap">
+            <Reveal className="sec-head"><span className="num">07</span><h2>New to AI? <em>Start here.</em></h2></Reveal>
+            <Reveal className="principles">
+              {GUIDES.map(([href, h, p]) => (
+                <div className="pr" key={href}><span className="mk">+</span><div><h3><a href={href}>{h}</a></h3><p>{p}</p></div></div>
+              ))}
+            </Reveal>
           </div>
         </section>
 
@@ -243,7 +260,7 @@ export default function App() {
           <div className="meta" style={{ textAlign: 'right' }}>
             <a className="small" href={`mailto:${EMAIL}`}>{EMAIL}</a><br />
             <a className="small" href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a><br />
-            © {year} Xerikos LLC
+            <span suppressHydrationWarning>© {year} Xerikos LLC</span>
           </div>
         </div>
       </footer>

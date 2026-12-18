@@ -6,4 +6,7 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   base: './',
   plugins: [react(), tailwindcss()],
+  build: {
+    rollupOptions: { input: ['index.html', 'ai-proof-of-concept.html', 'getting-started-with-ai.html'] },
+  },
 })
